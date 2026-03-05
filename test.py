@@ -1,1 +1,1 @@
-print("Hello!")
+print("Hello!") #the result will be Hello
